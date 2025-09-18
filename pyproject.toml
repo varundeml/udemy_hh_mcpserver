@@ -1,0 +1,28 @@
+[project]
+name = "mcp_udemy"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "email-validator>=2.3.0",
+    "mcp[cli]>=1.13.1",
+    "pillow>=11.3.0",
+    "pyautogui>=0.9.54",
+    "pydantic[email]>=2.11.7",
+    "pyscreeze>=1.0.1",
+    "requests>=2.32.5",
+]
+
+[project.scripts]
+mcp-server = "mcpserver.__main__:main"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
